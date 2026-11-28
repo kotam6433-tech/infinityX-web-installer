@@ -2,7 +2,7 @@
 
 カスタムROM「Project Infinity X」を、PCのブラウザだけで Android 端末に書き込むための Web インストーラです。`platform-tools`（adb / fastboot コマンド）のインストールは不要で、書き込みはすべてブラウザの WebUSB 経由で行います。
 
-- 公開ページ: https://USERNAME.github.io/infinity-x-web-installer/
+- 公開ページ: https://kotam6433-tech.github.io/infinityX-web-installer/
 - 対応機種・配布ファイルの配布元: [Project Infinity X 公式サイト](https://projectinfinity-x.com/downloads)
 
 > ⚠️ **必ずお読みください**
