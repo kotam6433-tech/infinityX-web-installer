@@ -1,6 +1,6 @@
 # Infinity X Web Installer
 
-A web installer for flashing the custom ROM "Project Infinity X" to an Android device using only a PC browser. No need to install `platform-tools` (adb / fastboot commands) — everything is done over WebUSB in the browser.
+A web installer for flashing the custom ROM "Project Infinity X" to an Android device using only a PC and Android browser. No need to install `platform-tools` (adb / fastboot commands) — everything is done over WebUSB in the browser.
 
 - Live page: https://kotam6433-tech.github.io/infinityX-web-installer/
 - Supported devices and downloads: [Project Infinity X official site](https://projectinfinity-x.com/downloads)
@@ -55,7 +55,7 @@ The original data of the supported-device database belongs to the official Proje
 
 # Infinity X Web Installer（日本語）
 
-カスタムROM「Project Infinity X」を、PCのブラウザだけで Android 端末に書き込むための Web インストーラです。`platform-tools`（adb / fastboot コマンド）のインストールは不要で、書き込みはすべてブラウザの WebUSB 経由で行います。
+カスタムROM「Project Infinity X」を、PCやandroidのブラウザだけで Android 端末に書き込むための Web インストーラです。`platform-tools`（adb / fastboot コマンド）のインストールは不要で、書き込みはすべてブラウザの WebUSB 経由で行います。
 
 - 公開ページ: https://kotam6433-tech.github.io/infinityX-web-installer/
 - 対応機種・配布ファイルの配布元: [Project Infinity X 公式サイト](https://projectinfinity-x.com/downloads)
